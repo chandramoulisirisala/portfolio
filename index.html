@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chandra Mouli Sirisala | Embedded • IoT • Hardware</title>
+  <meta name="description" content="Portfolio of Chandra Mouli Sirisala — Embedded Systems, IoT, Electronics, Smart Automation, RF fundamentals." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top progress bar -->
+  <div class="progress" aria-hidden="true"><div class="progress__bar" id="progressBar"></div></div>
+
+  <!-- Floating header -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="Go to top">
+        <span class="brand__mark">⚡</span>
+        <span class="brand__text">CMS</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        
+        
+        <ul class="nav__list" id="navList">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#internships">Internships</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a class="btn btn--ghost" href="#contact">Contact</a></li>
+        </ul>
+
+
+      </nav>
+
+      <div class="header__actions">
+        <button class="iconbtn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="icon">
+            <path d="M21.64 13a1 1 0 0 0-1.05-.14 8 8 0 0 1-10.45-10.45A1 1 0 0 0 9 1.36 10 10 0 1 0 22.64 14a1 1 0 0 0-1-.99ZM12 20a8 8 0 0 1-3.35-15.27A10 10 0 0 0 19.27 15.35 7.98 7.98 0 0 1 12 20Z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    
+    
+    
+    
+    
+    
+    
+    <!-- HERO -->
+    <section class="hero hero--absolute-center">
+      <div class="container hero__centerWrap">
+        <div class="hero__content reveal">
+          <img src="profile.jpg" alt="Chandra Mouli Sirisala" class="heroAvatar"/>
+
+          <h1 class="hero__title">Chandra Mouli Sirisala</h1>
+          <p class="heroRole">Electrical Engineer</p>
+
+          <div class="hero__meta hero__meta--center">
+            <div class="meta">
+              <span class="meta__label">Email</span>
+              <span class="meta__value">
+                <a href="mailto:chandramoulisirisala@gmail.com">chandramoulisirisala@gmail.com</a>
+              </span>
+            </div>
+            <div class="meta">
+              <span class="meta__label">Links</span>
+              <span class="meta__value">
+                <a href="https://www.linkedin.com/in/chandramoulisirisala/" class="mutedlink" target="_blank">LinkedIn</a> •
+                <a href="Resume_New.pdf" class="mutedlink" target="_blank">Resume</a>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>About Me</h2>
+        </div>
+
+        <div class="grid grid--2">
+          <!-- Text -->
+          <div class="card reveal">
+            <p>
+              I am an Electrical Engineering graduate student with a strong interest in
+              <b>Embedded Systems, IoT, Electronics, Smart Automation, and RF fundamentals</b>.
+              My focus is on building <b>sensor-driven, hardware–software integrated systems</b>
+              that reliably acquire, process, and communicate real-world data.
+            </p>
+            <p>
+              I have hands-on experience with <b>real-time data acquisition</b>,
+              embedded firmware development, Android-based sensor applications,
+              and IoT communication stacks. I enjoy working across the full system lifecycle —
+              from design and integration to testing and validation.
+            </p>
+          </div>
+
+          <!-- Stats / Design Block -->
+          <div class="heroCard reveal">
+            <div class="heroCard__top">
+              <div class="badge">BUILD • TEST • DEPLOY</div>
+            </div>
+
+            <div class="heroCard__mid">
+              <div class="stat">
+                <div class="stat__num">5+</div>
+                <div class="stat__label">Sensors integrated</div>
+              </div>
+              <div class="stat">
+                <div class="stat__num">95%+</div>
+                <div class="stat__label">DAQ reliability (lab)</div>
+              </div>
+              <div class="stat">
+                <div class="stat__num">40%</div>
+                <div class="stat__label">Response latency improvement</div>
+              </div>
+            </div>
+
+            <div class="heroCard__bottom">
+              <div class="miniRow">
+                <span class="dot"></span><span class="mini">GPIO • I2C • SPI • UART</span>
+              </div>
+              <div class="miniRow">
+                <span class="dot"></span><span class="mini">MQTT • REST • TCP/IP</span>
+              </div>
+              <div class="miniRow">
+                <span class="dot"></span><span class="mini">HFSS • S-Params • VSWR</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Skills</h2>
+          <p class="section__sub">A quick scan of what I use to build and validate embedded systems.</p>
+        </div>
+
+        <div class="grid grid--4">
+          <article class="card reveal">
+            <h3>Embedded & Hardware</h3>
+            <ul class="list">
+              <li>Arduino, ESP32, Raspberry Pi</li>
+              <li>GPIO, I2C, SPI, UART</li>
+              <li>Real-time sensor data acquisition</li>
+              <li>Sensor validation & calibration</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>IoT & Smart Systems</h3>
+            <ul class="list">
+              <li>MQTT, HTTP, REST APIs</li>
+              <li>Edge-to-cloud telemetry</li>
+              <li>Event-driven logic & fault handling</li>
+              <li>Structured logging for debug</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Software</h3>
+            <ul class="list">
+              <li>C (Embedded), Python</li>
+              <li>Java (Android)</li>
+              <li>Linux fundamentals</li>
+              <li>Git & GitHub</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>RF & Wireless</h3>
+            <ul class="list">
+              <li>WiFi/BLE fundamentals</li>
+              <li>Microstrip patch antenna basics</li>
+              <li>S-Parameters, VSWR analysis</li>
+              <li>HFSS exposure</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Featured Projects</h2>
+          <p class="section__sub">Click a project to view full details (problem → design → results).</p>
+        </div>
+
+        <div class="filters reveal" aria-label="Project filters">
+          <button class="pill is-active" data-filter="all">All</button>
+          <button class="pill" data-filter="embedded">Embedded</button>
+          <button class="pill" data-filter="iot">IoT</button>
+          <button class="pill" data-filter="android">Android</button>
+          <button class="pill" data-filter="rf">RF</button>
+        </div>
+
+        <div class="grid grid--3" id="projectGrid">
+          <article class="proj reveal" data-tags="android,embedded">
+            <div class="proj__top">
+              <span class="tag">Android</span><span class="tag">Sensors</span>
+              <span class="proj__icon">📱</span>
+            </div>
+            <h3>Multi-Sensor Data Acquisition App</h3>
+            <p class="muted">Real-time acquisition + event-driven validation of accelerometer, proximity, light, motion sensors.</p>
+            <div class="proj__meta">
+              <span class="small">Android Sensor Framework • Java</span>
+              <button class="linkbtn" data-open="p1">View details →</button>
+            </div>
+          </article>
+
+          <article class="proj reveal" data-tags="iot,embedded">
+            <div class="proj__top">
+              <span class="tag">IoT</span><span class="tag">Raspberry Pi</span>
+              <span class="proj__icon">📡</span>
+            </div>
+            <h3>Smart Sensor Monitoring & Dashboard</h3>
+            <p class="muted">Integrated 5+ sensors with continuous acquisition, validation logic, and structured logging.</p>
+            <div class="proj__meta">
+              <span class="small">GPIO • DAQ • Monitoring</span>
+              <button class="linkbtn" data-open="p2">View details →</button>
+            </div>
+          </article>
+
+          <article class="proj reveal" data-tags="embedded,iot">
+            <div class="proj__top">
+              <span class="tag">Automation</span><span class="tag">Control</span>
+              <span class="proj__icon">🌡️</span>
+            </div>
+            <h3>AI-Enabled Smart Thermostat</h3>
+            <p class="muted">Sensor-driven decision logic for closed-loop control; optimized response & low-power behavior.</p>
+            <div class="proj__meta">
+              <span class="small">Sensors • Control Logic</span>
+              <button class="linkbtn" data-open="p3">View details →</button>
+            </div>
+          </article>
+
+          <article class="proj reveal" data-tags="rf">
+            <div class="proj__top">
+              <span class="tag">RF</span><span class="tag">HFSS</span>
+              <span class="proj__icon">📶</span>
+            </div>
+            <h3>Microstrip Patch Antenna (5G)</h3>
+            <p class="muted">HFSS simulation of sub-6 GHz antenna; impedance matching, VSWR and return loss optimization.</p>
+            <div class="proj__meta">
+              <span class="small">HFSS • S-Params • VSWR</span>
+              <button class="linkbtn" data-open="p4">View details →</button>
+            </div>
+          </article>
+
+          <article class="proj reveal" data-tags="embedded,iot">
+            <div class="proj__top">
+              <span class="tag">Embedded IoT</span><span class="tag">Arduino</span>
+              <span class="proj__icon">🅿️</span>
+            </div>
+            <h3>Smart Parking Monitoring & Control</h3>
+            <p class="muted">IR sensors for slot detection + ESP module for connectivity + automated gate control.</p>
+            <div class="proj__meta">
+              <span class="small">Arduino • ESP8266/ESP32</span>
+              <button class="linkbtn" data-open="p5">View details →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+<!-- INTERNSHIPS -->
+    <section class="section" id="internships">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Internship Experience</h2>
+        </div>
+
+        <div class="card reveal">
+          <h3>Intern – RF Broadcasting Systems</h3>
+          <p class="muted">All India Radio (AIR), Visakhapatnam</p>
+          <p class="small">May 2023 – Jun 2023</p>
+          <ul class="list">
+            <li>Studied end-to-end RF broadcast transmission systems supporting 24×7 operations.</li>
+            <li>Monitored antenna transmission, modulation quality, and audio signal integrity.</li>
+            <li>Worked with RF transmitters, power amplifiers, and filters during live broadcasts.</li>
+          </ul>
+        </div>
+
+        <div class="card reveal" style="margin-top:1rem;">
+          <h3>Trainee – Networking & Switching</h3>
+          <p class="muted">Cisco Networking Academy</p>
+          <p class="small">Jun 2020 – Nov 2020</p>
+          <ul class="list">
+            <li>Gained hands-on exposure to routing, switching, and networking fundamentals.</li>
+            <li>Analyzed packet flow using OSI and TCP/IP models.</li>
+            <li>Configured IP addressing and basic routing in lab environments.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+    
+    <!-- EDUCATION -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Education</h2>
+        </div>
+
+        <div class="card reveal">
+          <h3>Master of Science in Electrical Engineering</h3>
+          <p class="muted">University at Buffalo, The State University of New York, USA</p>
+          <p class="small">Aug 2024 – Dec 2025 (Expected May 2026)</p>
+          <p>
+            <b>Relevant Coursework:</b>
+            Semiconductor Devices I & II, VLSI Electronics,
+            Digital Signal Processing, MIMO Wireless Communications,
+            Wearables & Implantable Sensors, Internet of Things (IoT).
+          </p>
+        </div>
+
+        <div class="card reveal" style="margin-top:1rem;">
+          <h3>Bachelor of Technology in Electronics & Communication Engineering</h3>
+          <p class="muted">Krishna University, India</p>
+          <p class="small">Aug 2021 – Apr 2024</p>
+          <p>
+            <b>Relevant Coursework:</b>
+            Microcontrollers & Interfacing, Control Systems,
+            Digital Signal Processing, VLSI Design,
+            Optical Communication, CMOS IC Design.
+          </p>
+        </div>
+
+        <div class="card reveal" style="margin-top:1rem;">
+          <h3>Diploma in Electronics & Communication Engineering</h3>
+          <p class="muted">Government Polytechnic, Anakapalli, India</p>
+          <p class="small">Jun 2018 – Apr 2021</p>
+          <p>
+            <b>Relevant Coursework:</b>
+            Digital Electronics, Analog & Digital Communication,
+            Linear IC Applications, Microprocessors,
+            Microwave & Satellite Communication.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    
+
+    
+
+    
+
+    
+
+    
+    
+
+
+    
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Contact</h2>
+          <p class="section__sub">
+            Interested in my work or have an opportunity to discuss? Feel free to reach out.
+          </p>
+        </div>
+
+        <div class="grid grid--2">
+          <div class="card reveal">
+            <h3>Get in Touch</h3>
+            <p class="muted">
+              I’m actively seeking entry-level opportunities in Embedded Systems, IoT,
+              Electronics, and Smart Automation roles.
+            </p>
+
+            <div class="divider"></div>
+
+            <p><b>Email</b></p>
+            <p>
+              <a href="mailto:chandramoulisirisala@gmail.com">
+                chandramoulisirisala@gmail.com
+              </a>
+            </p>
+
+            <div class="divider"></div>
+
+            <div style="display:flex; gap:0.75rem; flex-wrap:wrap;">
+              <a class="btn" href="Resume_New.pdf" download>Download Resume</a>
+              <a class="btn btn--ghost" href="mailto:chandramoulisirisala@gmail.com">
+                Email Me
+              </a>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <h3>Professional Profiles</h3>
+            <p class="muted">
+              You can also learn more about my background and experience here:
+            </p>
+
+            <ul class="list">
+              <li><a href="https://www.linkedin.com/in/chandramoulisirisala/" class="mutedlink" target="_blank">LinkedIn Profile</a></li>
+              <li><a href="Resume_New.pdf" class="mutedlink" target="_blank">Resume (PDF)</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <button class="toTop" id="toTop" aria-label="Back to top">↑</button>
+
+    <!-- MODALS (Project Details) -->
+    <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true">
+      <div class="modal__overlay" id="modalOverlay"></div>
+      <div class="modal__panel" role="document">
+        <button class="iconbtn modal__close" id="modalClose" aria-label="Close details">✕</button>
+        <div id="modalContent"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> Chandra Mouli Sirisala • Built for Embedded / IoT / Hardware roles</p>
+      <p class="muted">Tip: Replace GitHub/LinkedIn/Resume links at the top. Add images later if you want.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
